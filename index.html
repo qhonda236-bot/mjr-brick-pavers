@@ -1,0 +1,1447 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <title>MJR Brick Pavers Professional</title>
+    
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="manifest" href="site.webmanifest">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MJR Brick Pavers Professional | Premium Paving & Masonry</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts for High-End Look -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Tailwind Config for Brand Colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            gold: '#D4AF37',
+                            goldDark: '#AA7C11',
+                            charcoal: '#1A1A1A',
+                            stoneLight: '#F5F5F3',
+                            stoneDark: '#2E2D2B',
+                            brick: '#8B4513'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Smooth Custom Styles for Interactions */
+        .before-after-container {
+            position: relative;
+            user-select: none;
+        }
+        .before-after-img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .image-overlay {
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
+            overflow: hidden;
+        }
+        .slider-button {
+            position: absolute;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background-color: white;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            cursor: ew-resize;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 10;
+        }
+        .scrolling-wrapper {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .scrolling-wrapper::-webkit-scrollbar {
+            display: none;
+        }
+        /* Variables y reseteo local para que no choque con tu CSS */
+.premium-showcase-container {
+  --bg-color: #f8f9fa;
+  --surface-color: #ffffff;
+  --text-main: #1a1a1a;
+  --text-muted: #666666;
+  --border-radius-lg: 24px;
+  --border-radius-sm: 12px;
+  --transition-smooth: 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: var(--surface-color);
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto; /* Centra el componente */
+  padding: 30px;
+  border-radius: var(--border-radius-lg);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.premium-showcase-container *,
+.premium-showcase-container *::before,
+.premium-showcase-container *::after {
+  box-sizing: inherit;
+}
+
+.showcase-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 20px;
+}
+
+@media (max-width: 600px) {
+  .showcase-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+.showcase-title {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+/* Interruptor */
+.premium-showcase-container {
+  /* Variables para TEMA OSCURO */
+  --bg-color: #000000;
+  --surface-color: #121212; /* Negro profundo para la tarjeta principal */
+  --surface-light: #2a2a2a; /* Gris oscuro para el interruptor */
+  --text-main: #ffffff; /* Texto blanco */
+  --text-muted: #888888; /* Texto gris */
+  --border-radius-lg: 24px;
+  --border-radius-sm: 12px;
+  --transition-smooth: 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: var(--surface-color);
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto; 
+  padding: 30px;
+  border-radius: var(--border-radius-lg);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5); /* Sombra más fuerte para fondo oscuro */
+  overflow: hidden;
+  color: var(--text-main);
+}
+
+.premium-showcase-container *,
+.premium-showcase-container *::before,
+.premium-showcase-container *::after {
+  box-sizing: inherit;
+}
+
+.showcase-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 20px;
+}
+
+.showcase-title {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+/* Interruptor Tema Oscuro */
+.premium-switch {
+  position: relative;
+  display: flex;
+  background: var(--surface-light);
+  border-radius: 100px;
+  padding: 4px;
+  width: fit-content;
+}
+
+.switch-glider {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: calc(50% - 4px);
+  height: calc(100% - 8px);
+  background: #3a3a3a; /* Color del botón activo */
+  border-radius: 100px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: transform var(--transition-smooth);
+}
+
+.switch-btn {
+  position: relative;
+  z-index: 1;
+  border: none;
+  background: transparent;
+  padding: 10px 24px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.switch-btn.active {
+  color: var(--text-main);
+}
+
+/* SOLUCIÓN AL BUG DEL CARRUSEL QUE DESAPARECE */
+.carousel-viewport {
+  overflow: hidden;
+  width: 100%;
+}
+
+.carousel-track {
+  display: flex;
+  width: 200%; /* CLAVE: 200% porque son 2 grupos (Antes y Después) */
+  transition: transform var(--transition-smooth);
+}
+
+.image-group {
+  display: flex;
+  width: 50%; /* CLAVE: Cada grupo ocupa exactamente la mitad del track (100% de la vista) */
+  gap: 20px;
+}
+
+.image-card {
+  position: relative;
+  flex: 1; 
+  margin: 0;
+  border-radius: var(--border-radius-sm);
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+}
+
+.image-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+.image-card:hover img {
+  transform: scale(1.05);
+}
+
+/* Etiquetas de imágenes oscuras */
+.image-label {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  background: rgba(0, 0, 0, 0.7); /* Fondo semi-transparente negro */
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  padding: 6px 14px;
+  border-radius: 100px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* Móviles */
+@media (max-width: 768px) {
+  .image-group {
+    flex-direction: column;
+  }
+  .showcase-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+    </style>
+</head>
+<body class="bg-[#121212] text-stone-100 font-sans antialiased overflow-x-hidden">
+
+    <!-- HEADER & NAVIGATION -->
+    <header class="sticky top-0 z-50 bg-[#121212]/95 backdrop-blur-md border-b border-stone-800 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-24 flex items-center justify-between">
+            
+            <!-- Company Logo (Crafted representation of Image 1) -->
+            <a href="#" class="flex items-center space-x-3 group">
+    <!-- Tu logotipo completo en una sola imagen -->
+   <img src="A1.png" alt="MJR Brick Pavers Professional" class="h-12 sm:h-14 w-auto object-contain rounded-lg transition-transform group-hover:scale-105 duration-200">
+
+<!-- Cambiamos 'hidden sm:block' por 'block' y adaptamos los tamaños de letra -->
+<div class="block">
+    <h1 class="text-sm sm:text-lg font-serif font-bold tracking-wide text-stone-100 group-hover:text-amber-500 transition-colors leading-tight">MJR BRICK PAVERS</h1>
+    <p class="text-[8px] sm:text-[10px] text-stone-400 uppercase tracking-widest leading-none mt-0.5">Professional Masonry & Design</p>
+</div>
+
+            <!-- Navigation Links -->
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium tracking-wider uppercase">
+                <a href="#inicio" class="text-stone-300 hover:text-amber-500 transition-colors">Home</a>
+                <a href="#nosotros" class="text-stone-300 hover:text-amber-500 transition-colors">About Us</a>
+                <a href="#prioridad" class="text-stone-300 hover:text-amber-500 transition-colors">Priority</a>
+                <a href="#proyectos" class="text-stone-300 hover:text-amber-500 transition-colors">Gallery</a>
+                <a href="#contacto" class="text-stone-300 hover:text-amber-500 transition-colors">Contact</a>
+            </nav>
+
+            <!-- CTA Phone Action Button -->
+            <div class="flex items-center space-x-4">
+                <a href="tel:248-662-6108" class="hidden lg:flex items-center bg-transparent border border-amber-500/40 hover:border-amber-500 text-amber-500 hover:text-white hover:bg-amber-500 px-4 py-2 rounded-full text-sm font-semibold tracking-wide transition-all duration-300">
+                    <i class="fa-solid fa-phone mr-2 animate-pulse"></i> 248-662-6108
+                </a>
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-stone-300 hover:text-white focus:outline-none" aria-label="Abrir Menú">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu Dropdown -->
+       <div id="mobile-menu" class="hidden md:hidden bg-[#1a1a1a] border-b border-stone-800 px-6 py-6 space-y-4">
+    <a href="#inicio" class="mobile-link block text-stone-300 hover:text-amber-500 font-medium">Home</a>
+    <a href="#nosotros" class="mobile-link block text-stone-300 hover:text-amber-500 font-medium">About Us</a>
+    <a href="#prioridad" class="mobile-link block text-stone-300 hover:text-amber-500 font-medium">Priority</a>
+    <a href="#proyectos" class="mobile-link block text-stone-300 hover:text-amber-500 font-medium">Gallery</a>
+    <a href="#contacto" class="mobile-link block text-stone-300 hover:text-amber-500 font-medium">Contact</a>
+    <div class="pt-4 border-t border-stone-800 flex flex-col space-y-3">
+        <a href="tel:248-662-6108" class="flex items-center justify-center bg-amber-500 text-stone-950 font-bold py-3 rounded-xl">
+            <i class="fa-solid fa-phone mr-2"></i> Call to 248-662-6108
+        </a>
+    </div>
+</div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="inicio" class="relative min-h-[90vh] flex items-center justify-center overflow-hidden py-12">
+        <!-- High-End Background Overlay with Gradients -->
+        <div class="absolute inset-0 z-0 bg-cover bg-center" style="background-image: linear-gradient(rgba(18,18,18,0.7), rgba(18,18,18,0.95)), url('A28.jpeg');"></div>
+        
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center sm:text-left grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7 space-y-6">
+                <!-- Premium Badge -->
+                <span class="inline-flex items-center space-x-2 bg-amber-500/10 border border-amber-500/30 text-amber-500 rounded-full px-4 py-1.5 text-xs font-semibold tracking-wider uppercase">
+                    <i class="fa-solid fa-award"></i> <span>22 Years of Professional Excellence</span>
+                </span>
+                
+                <h2 class="text-4xl sm:text-5xl md:text-6xl font-serif font-semibold tracking-tight text-white leading-none">
+                    Designing and Building <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-yellow-200 to-amber-500 font-normal italic">spaces with efficiency and quality</span>
+                </h2>
+                
+                <p class="text-stone-300 text-lg md:text-xl max-w-2xl font-light">
+                    We transformed your outdoor patio into an oasis of stone and brick. Sophisticated designs of fireplaces, geometric walkways, and landscaping to elevate the value and luxury of your property.
+                </p>
+
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4 pt-4">
+                    <a href="#contacto" class="inline-flex justify-center items-center bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-stone-950 font-bold px-8 py-4 rounded-xl shadow-lg hover:shadow-amber-500/20 transition-all duration-300 transform hover:-translate-y-0.5">
+                        <i class="fa-solid fa-calculator mr-2"></i>Quote My Project
+                    </a>
+                    <a href="#proyectos" class="inline-flex justify-center items-center bg-transparent border border-stone-700 hover:border-amber-500 hover:bg-stone-800 text-stone-100 font-semibold px-8 py-4 rounded-xl transition-all duration-300">
+                        <i class="fa-solid fa-images mr-2"></i> See Royal Gallery
+
+                    </a>
+                </div>
+
+                <!-- Trusted Info Bar -->
+                <div class="grid grid-cols-3 gap-6 pt-8 border-t border-stone-800 max-w-lg">
+                    <div>
+                        <p class="text-2xl sm:text-3xl font-serif font-bold text-white">22+</p>
+                        <p class="text-xs text-stone-400 uppercase tracking-wider">Years of Experience</p>
+                    </div>
+                    <div>
+                        <p class="text-2xl sm:text-3xl font-serif font-bold text-white">100%</p>
+                        <p class="text-xs text-stone-400 uppercase tracking-wider">Aesthetic Guarantee</p>
+                    </div>
+                    <div>
+                        <p class="text-2xl sm:text-3xl font-serif font-bold text-white">A+</p>
+                        <p class="text-xs text-stone-400 uppercase tracking-wider">Quality of Materials</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Floating Card Image simulating Premium Brickwork -->
+            <div class="lg:col-span-5 relative hidden lg:block">
+                <div class="absolute -inset-1 rounded-2xl bg-gradient-to-r from-amber-500 to-yellow-300 opacity-30 blur"></div>
+                <div class="relative bg-stone-900 rounded-2xl overflow-hidden border border-stone-800 shadow-2xl">
+                    <img src="A15.jpeg" alt="Detalle Adoquines" class="w-full h-80 object-cover opacity-90">
+                    <div class="p-6">
+                        <h3 class="font-serif text-xl text-white font-semibold">Details that last</h3>
+                        <p class="text-stone-400 text-sm mt-2">Our constructions combine the resistance of brick with the beauty of natural landscapes.</p>
+                        <div class="mt-4 flex items-center justify-between">
+                            <span class="text-xs text-amber-500 uppercase font-bold tracking-widest">MJR Professional</span>
+                            <span class="text-sm font-semibold text-stone-300">248-662-6108</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+
+<!-- FOUNDER SECTION (Customised exactly as Melvin J. Ratliff based on Masterminds layout) -->
+    <section id="nosotros" class="py-24 bg-[#181818] border-y border-stone-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+                
+                <!-- Founder Elegant Quote & Picture Area -->
+                <div class="lg:col-span-5 flex flex-col items-center text-center">
+                    <div class="relative">
+                        <!-- Decorative Frame mimicking Image 2 Masterminds -->
+                        <div class="w-72 h-72 sm:w-80 sm:h-80 rounded-full overflow-hidden border-4 border-amber-500/20 shadow-2xl relative z-10">
+                            <!-- Image representing Professional Builder/Founder -->
+                            <img src="A2.jpeg" alt="Melvin Josue Ratliff" class="w-full h-full object-cover">
+                        </div>
+                        <!-- Quote Icon decoration -->
+                        <div class="absolute -top-4 -right-4 bg-amber-500 text-stone-950 w-12 h-12 rounded-full flex items-center justify-center text-xl font-serif font-black shadow-lg z-20">
+                            “
+                        </div>
+                        <div class="absolute -bottom-6 -left-6 bg-stone-900 border border-stone-800 px-6 py-2.5 rounded-full shadow-lg z-20">
+                            <span class="text-xs font-semibold tracking-wider text-amber-500 uppercase">MJR FOUNDER</span>
+                        </div>
+                    </div>
+                    
+                    <h3 class="mt-10 font-serif text-3xl font-semibold tracking-tight text-white uppercase">Melvin Josue Ratliff</h3>
+                    <p class="text-xs uppercase tracking-widest text-amber-500 font-bold mt-1">Garden Designer</p>
+                    <p class="text-[11px] text-stone-500 uppercase tracking-widest mt-0.5">Located in the United States</p>
+                </div>
+
+                <!-- Bio & Professional Statements -->
+                <div class="lg:col-span-7 space-y-8">
+                    <div class="space-y-4">
+                        <span class="text-amber-500 text-sm font-bold uppercase tracking-widest">Our Essence</span>
+                        <h2 class="text-3xl sm:text-4xl font-serif font-semibold text-white">Commitment, Experience and Natural Art</h2>
+                        <div class="h-1 w-20 bg-amber-500 rounded-full"></div>
+                    </div>
+
+                    <!-- Contenedor de los párrafos -->
+                    <div class="space-y-4">
+                        <p class="text-stone-300 text-lg leading-relaxed font-light italic">
+                            "Melvin Josue Ratliff is a talented: <strong class="text-amber-400 not-italic font-medium"> landscape designer</strong> with a passion for transforming outdoor spaces into authentic works of natural art. His approach combines aesthetics, functionality, and sustainability, creating environments that beautify and enhance the quality of life for his clients."
+                        </p>
+                        
+                        <p class="text-stone-300 text-base leading-relaxed">
+                            Committed to excellence in garden design, always seeking to inspire and educate his clients about the importance of green spaces. His passion and dedication make him a benchmark in the landscaping sector in the state.
+                        </p>
+                        <p class="text-stone-300 text-base leading-relaxed">
+                           Married and father of five children, to whom he teaches the value of honest work every day.
+                        </p>
+                    </div>
+                    
+
+                    <!-- Core highlights, Skills & Approach (4 Cards Grid) -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4">
+                        
+                        <!-- Tarjeta 1 -->
+                        <div class="p-5 bg-stone-900 rounded-2xl border border-stone-800/80 hover:border-amber-500/30 transition-all">
+                            <div class="text-amber-500 text-xl mb-2"><i class="fa-solid fa-tree-city"></i></div>
+                            <h4 class="font-serif text-lg text-white font-semibold">Experience</h4>
+                            <p class="text-xs text-stone-400 mt-1">With over 22 years of experience in residential and commercial garden design, Melvin has worked on projects ranging from small patios to large landscapes. His experience includes.</p>
+                        </div>
+                        
+                        <!-- Tarjeta 2 -->
+                        <div class="p-5 bg-stone-900 rounded-2xl border border-stone-800/80 hover:border-amber-500/30 transition-all">
+                            <div class="text-amber-500 text-xl mb-2"><i class="fa-solid fa-compass-drafting"></i></div>
+                            <h4 class="font-serif text-lg text-white font-semibold">Design & Construction</h4>
+                            <p class="text-xs text-stone-400 mt-1">Experience Pre-millimeter planning to ensure clean cuts, alignments, and long-lasting symmetries. Expertly constructed hardscapes designed for durability, seamless integration, and timeless elegance.</p>
+                        </div>
+
+                        <!-- Tarjeta 3: HABILIDADES -->
+                        <div class="p-5 bg-stone-900 rounded-2xl border border-stone-800/80 hover:border-amber-500/30 transition-all">
+                            <div class="text-amber-500 text-xl mb-3"><i class="fa-solid fa-list-check"></i></div>
+                            <h4 class="font-serif text-lg text-white font-semibold mb-3">Skills & Expertise</h4>
+                            <ul class="text-sm text-stone-400 space-y-2.5">
+                                <li class="flex items-start">
+                                    <i class="fa-solid fa-check text-amber-500 mt-1 mr-3 text-xs"></i> 
+                                    <span>Mastery in landscape design and garden planning.</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa-solid fa-check text-amber-500 mt-1 mr-3 text-xs"></i> 
+                                    <span>Knowledge in horticulture and selection of suitable plants.</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa-solid fa-check text-amber-500 mt-1 mr-3 text-xs"></i> 
+                                    <span>Experience in the use of landscape design software.</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa-solid fa-check text-amber-500 mt-1 mr-3 text-xs"></i> 
+                                    <span>Project management and customer service skills.</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa-solid fa-star text-amber-500 mt-1 mr-3 text-xs"></i> 
+                                    <span><span class="font-medium text-stone-200">Design Style:</span> [Ej: Modern & Sustainable]</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Tarjeta 4: ENFOQUE (NUEVA) -->
+                        <div class="p-5 bg-stone-900 rounded-2xl border border-stone-800/80 hover:border-amber-500/30 transition-all">
+                            <div class="text-amber-500 text-xl mb-3"><i class="fa-solid fa-seedling"></i></div>
+                            <h4 class="font-serif text-lg text-white font-semibold mb-3">Design Approach</h4>
+                            <p class="text-sm text-stone-400 leading-relaxed">
+                                Melvin's approach is characterized by the combination of native and exotic elements. He pays attention to the harmony between plants and their environment, and seeks to create spaces that invite relaxation and contemplation.
+                            </p>
+                        </div>
+
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+<section class="premium-showcase-container">
+  <header class="showcase-header">
+    <h2 class="showcase-title">Transformación</h2>
+    <div class="premium-switch">
+      <div class="switch-glider" id="glider"></div>
+      <button class="switch-btn active" id="btn-antes">Antes</button>
+      <button class="switch-btn" id="btn-despues">Después</button>
+    </div>
+  </header>
+
+  <div class="carousel-viewport">
+    <div class="carousel-track" id="track">
+      
+      <div class="image-group">
+        <figure class="image-card">
+          <img src="A27.jpeg" alt="Antes - Vista Frontal">
+          <figcaption class="image-label">Antes - Vista Frontal</figcaption>
+        </figure>
+        <figure class="image-card">
+          <img src="A39.jpeg" alt="Antes - Detalle">
+          <figcaption class="image-label">Antes - Detalle</figcaption>
+        </figure>
+      </div>
+
+      <div class="image-group">
+        <figure class="image-card">
+          <img src="A19.jpeg" alt="Después - Vista Frontal">
+          <figcaption class="image-label">Después - Vista Frontal</figcaption>
+        </figure>
+        <figure class="image-card">
+          <img src="A40.jpeg" alt="Después - Detalle">
+          <figcaption class="image-label">Después - Detalle</figcaption>
+        </figure>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!-- PRIORITY, HISTORY & EXPERTISE SECTION -->
+    <section id="prioridad" class="py-24 bg-[#121212] relative overflow-hidden">
+        <!-- Background graphics -->
+        <div class="absolute -right-64 top-1/2 -translate-y-1/2 w-[500px] h-[500px] rounded-full bg-amber-500/5 blur-[100px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Grid cambiado a 3 columnas para que quepan los tres bloques -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Our Priority Card -->
+                <div class="bg-gradient-to-br from-stone-900 to-stone-950 p-8 rounded-3xl border border-stone-800 shadow-xl relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-amber-500/5 rounded-full blur-2xl transition-all group-hover:bg-amber-500/10"></div>
+                    <div class="flex items-center space-x-4 mb-6">
+                        <div class="w-12 h-12 bg-amber-500/10 border border-amber-500/30 rounded-xl flex items-center justify-center text-amber-500 text-xl">
+                            <i class="fa-solid fa-circle-check"></i>
+                        </div>
+                        <div>
+                            <span class="text-[10px] text-amber-500 uppercase tracking-widest font-bold">The Goal</span>
+                            <h3 class="font-serif text-2xl font-semibold text-white">Our Priority</h3>
+                        </div>
+                    </div>
+                    <p class="text-stone-300 text-sm leading-relaxed font-light">
+                        "That every project our company undertakes is delivered with <strong class="text-amber-400 font-semibold">efficiency and quality</strong>, that every aesthetic detail stands out."
+                    </p>
+                    <ul class="mt-6 space-y-3 text-stone-400 text-sm">
+                        <li class="flex items-center space-x-2"><i class="fa-solid fa-star text-amber-500 text-xs"></i> <span>Millimeter cuts & leveling</span></li>
+                        <li class="flex items-center space-x-2"><i class="fa-solid fa-star text-amber-500 text-xs"></i> <span>Top-notch materials</span></li>
+                        <li class="flex items-center space-x-2"><i class="fa-solid fa-star text-amber-500 text-xs"></i> <span>Impeccable cleanliness</span></li>
+                    </ul>
+                </div>
+
+                <!-- Our Beginnings Card -->
+                <div class="bg-gradient-to-br from-stone-900 to-[#1d1d1b] p-8 rounded-3xl border border-stone-800 shadow-xl relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-amber-500/5 rounded-full blur-2xl transition-all group-hover:bg-amber-500/10"></div>
+                    <div class="flex items-center space-x-4 mb-6">
+                        <div class="w-12 h-12 bg-amber-500/10 border border-amber-500/30 rounded-xl flex items-center justify-center text-amber-500 text-xl">
+                            <i class="fa-solid fa-hourglass-start"></i>
+                        </div>
+                        <div>
+                            <span class="text-[10px] text-amber-500 uppercase tracking-widest font-bold">Career</span>
+                            <h3 class="font-serif text-2xl font-semibold text-white">Our Beginnings</h3>
+                        </div>
+                    </div>
+                    <p class="text-stone-300 text-sm leading-relaxed font-light">
+                       "MJR BRICK PAVERS has <strong class="text-amber-400 font-semibold">22 years of experience</strong> in the construction of brick patios, stone fireplaces, and ornamental gardening."
+                    </p>
+                    <div class="mt-6 pt-6 border-t border-stone-800 grid grid-cols-2 gap-4 text-center">
+                        <div class="bg-[#121212]/80 p-3 rounded-xl border border-stone-800">
+                            <span class="block text-xl font-bold text-amber-500">22+</span>
+                            <span class="text-[9px] text-stone-400 uppercase tracking-wider">Years of Art</span>
+                        </div>
+                        <div class="bg-[#121212]/80 p-3 rounded-xl border border-stone-800">
+                            <span class="block text-xl font-bold text-amber-500">100+</span>
+                            <span class="text-[9px] text-stone-400 uppercase tracking-wider">Completed</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- NEW: Experts/Expertise Card -->
+                <div class="bg-gradient-to-br from-stone-900 to-stone-950 p-8 rounded-3xl border border-stone-800 shadow-xl relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-amber-500/5 rounded-full blur-2xl transition-all group-hover:bg-amber-500/10"></div>
+                    <div class="flex items-center space-x-4 mb-6">
+                        <div class="w-12 h-12 bg-amber-500/10 border border-amber-500/30 rounded-xl flex items-center justify-center text-amber-500 text-xl">
+                            <i class="fa-solid fa-users-gear"></i>
+                        </div>
+                        <div>
+                            <span class="text-[10px] text-amber-500 uppercase tracking-widest font-bold">Expertise</span>
+                            <h3 class="font-serif text-2xl font-semibold text-white">Experts</h3>
+                        </div>
+                    </div>
+                    <ul class="text-stone-300 text-sm space-y-4">
+                        <li class="flex items-start">
+                            <span class="text-amber-500 mr-2">•</span> 
+                            <span><strong>Residential Garden Design:</strong> Creation of personalized spaces that reflect the owner's lifestyle.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-amber-500 mr-2">•</span> 
+                            <span><strong>Architecture Collaboration:</strong> Partnering with professionals to integrate landscape and structure.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-amber-500 mr-2">•</span> 
+                            <span><strong>Sustainability Projects:</strong> Eco-friendly designs promoting biodiversity and water efficiency.</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE BEFORE/AFTER SLIDER (Highly Interactive Premium Feature) -->
+    <section id="proyectos" class="py-24 bg-[#121212]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
+            <div class="space-y-4 max-w-2xl">
+                <span class="text-amber-500 text-xs font-bold uppercase tracking-widest">Our Artworks</span>
+                <h2 class="text-3xl sm:text-4xl font-serif font-semibold text-white">Real Projects Gallery</h2>
+                <p class="text-stone-400 text-sm">Complete design of children's playgrounds with modern structures, implementation of special machinery.</p>
+            </div>
+        </div>
+
+        <div id="slider-container" class="flex overflow-x-auto gap-6 pb-8 snap-x snap-mandatory scroll-smooth" style="scrollbar-width: none; -ms-overflow-style: none;">
+    
+            <div class="project-card flex-none w-[85vw] sm:w-[320px] h-fit bg-stone-900 rounded-3xl overflow-hidden border border-stone-800 shadow-xl group hover:-translate-y-1 transition-all duration-300 snap-start" data-category="chimeneas">
+                <div class="relative overflow-hidden aspect-[3/5]">
+                    <div class="absolute inset-0 bg-stone-950 flex items-center justify-center">
+                        <span class="text-xs text-stone-500">Chimenea de Piedra</span>
+                    </div>
+                    <img src="A9.jpeg" alt="Chimenea de Piedra con Pérgola de Madera" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-90">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-90"></div>
+                    <div class="absolute bottom-6 left-6 right-6"></div>
+                </div>
+            </div>
+
+            <div class="project-card flex-none w-[85vw] sm:w-[320px] h-fit bg-stone-900 rounded-3xl overflow-hidden border border-stone-800 shadow-xl group hover:-translate-y-1 transition-all duration-300 snap-start" data-category="chimeneas">
+                <div class="relative overflow-hidden aspect-[3/5]">
+                    <div class="absolute inset-0 bg-stone-950 flex items-center justify-center">
+                        <span class="text-xs text-stone-500">Chimenea de Piedra</span>
+                    </div>
+                    <img src="A4.jpeg" alt="Chimenea Rústica de Piedra Completa" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-90">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-90"></div>
+                    <div class="absolute bottom-6 left-6 right-6"></div>
+                </div>
+            </div>
+
+            <div class="project-card flex-none w-[85vw] sm:w-[320px] h-fit bg-stone-900 rounded-3xl overflow-hidden border border-stone-800 shadow-xl group hover:-translate-y-1 transition-all duration-300 snap-start" data-category="chimeneas">
+                <div class="relative overflow-hidden aspect-[3/5]">
+                    <div class="absolute inset-0 bg-stone-950 flex items-center justify-center">
+                        <span class="text-xs text-stone-500">Chimenea de Piedra</span>
+                    </div>
+                    <img src="A26.jpeg" alt="Chimenea de Piedra Interior" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-90">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-90"></div>
+                    <div class="absolute bottom-6 left-6 right-6"></div>
+                </div>
+            </div>
+
+            <div class="project-card flex-none w-[85vw] sm:w-[320px] h-fit bg-stone-900 rounded-3xl overflow-hidden border border-stone-800 shadow-xl group hover:-translate-y-1 transition-all duration-300 snap-start" data-category="chimeneas">
+                <div class="relative overflow-hidden aspect-[3/5]">
+                    <div class="absolute inset-0 bg-stone-950 flex items-center justify-center">
+                        <span class="text-xs text-stone-500">Chimenea de Piedra</span>
+                    </div>
+                    <img src="A19.jpeg" alt="Proceso de construcción" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-80">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-90"></div>
+                    <div class="absolute bottom-6 left-6 right-6"></div>
+                </div>
+            </div>
+
+            <div class="project-card flex-none w-[85vw] sm:w-[320px] h-fit bg-stone-900 rounded-3xl overflow-hidden border border-stone-800 shadow-xl group hover:-translate-y-1 transition-all duration-300 snap-start" data-category="chimeneas">
+                <div class="relative overflow-hidden aspect-[3/5]">
+                    <div class="absolute inset-0 bg-stone-950 flex items-center justify-center">
+                        <span class="text-xs text-stone-500">Chimenea de Piedra</span>
+                    </div>
+                    <img src="A20.jpeg" alt="Proceso de construcción" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-80">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-90"></div>
+                    <div class="absolute bottom-6 left-6 right-6"></div>
+                </div>
+            </div>
+
+            <div class="project-card flex-none w-[85vw] sm:w-[320px] h-fit bg-stone-900 rounded-3xl overflow-hidden border border-stone-800 shadow-xl group hover:-translate-y-1 transition-all duration-300 snap-start" data-category="chimeneas">
+                <div class="relative overflow-hidden aspect-[3/5]">
+                    <div class="absolute inset-0 bg-stone-950 flex items-center justify-center">
+                        <span class="text-xs text-stone-500">Chimenea de Piedra</span>
+                    </div>
+                    <img src="A22.jpeg" alt="Proceso de construcción" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-80">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-90"></div>
+                    <div class="absolute bottom-6 left-6 right-6"></div>
+                </div>
+            </div>
+
+            <div class="project-card flex-none w-[85vw] sm:w-[320px] h-fit bg-stone-900 rounded-3xl overflow-hidden border border-stone-800 shadow-xl group hover:-translate-y-1 transition-all duration-300 snap-start" data-category="chimeneas">
+                <div class="relative overflow-hidden aspect-[3/5]">
+                    <div class="absolute inset-0 bg-stone-950 flex items-center justify-center">
+                        <span class="text-xs text-stone-500">Chimenea de Piedra</span>
+                    </div>
+                    <img src="A29.jpeg" alt="Proceso de construcción" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-80">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-90"></div>
+                    <div class="absolute bottom-6 left-6 right-6"></div>
+                </div>
+            </div>
+
+            <div class="project-card flex-none w-[85vw] sm:w-[320px] h-fit bg-stone-900 rounded-3xl overflow-hidden border border-stone-800 shadow-xl group hover:-translate-y-1 transition-all duration-300 snap-start" data-category="chimeneas">
+                <div class="relative overflow-hidden aspect-[3/5]">
+                    <div class="absolute inset-0 bg-stone-950 flex items-center justify-center">
+                        <span class="text-xs text-stone-500">Chimenea de Piedra</span>
+                    </div>
+                    <img src="A30.jpeg" alt="Proceso de construcción" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-80">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-90"></div>
+                    <div class="absolute bottom-6 left-6 right-6"></div>
+                </div>
+            </div>
+
+            <div class="project-card flex-none w-[85vw] sm:w-[320px] h-fit bg-stone-900 rounded-3xl overflow-hidden border border-stone-800 shadow-xl group hover:-translate-y-1 transition-all duration-300 snap-start" data-category="chimeneas">
+                <div class="relative overflow-hidden aspect-[3/5]">
+                    <div class="absolute inset-0 bg-stone-950 flex items-center justify-center">
+                        <span class="text-xs text-stone-500">Chimenea de Piedra</span>
+                    </div>
+                    <img src="A10.jpeg" alt="Sendero de Adoquines" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-90">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-90"></div>
+                    <div class="absolute bottom-6 left-6 right-6"></div>
+                </div>
+            </div>
+
+            <div class="project-card flex-none w-[85vw] sm:w-[320px] h-fit bg-stone-900 rounded-3xl overflow-hidden border border-stone-800 shadow-xl group hover:-translate-y-1 transition-all duration-300 snap-start" data-category="chimeneas">
+                <div class="relative overflow-hidden aspect-[3/5]">
+                    <div class="absolute inset-0 bg-stone-950 flex items-center justify-center">
+                        <span class="text-xs text-stone-500">Chimenea de Piedra</span>
+                    </div>
+                    <img src="A11.jpeg" alt="Sendero de Adoquines" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-90">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-90"></div>
+                    <div class="absolute bottom-6 left-6 right-6"></div>
+                </div>
+            </div>
+
+            <div class="project-card flex-none w-[85vw] sm:w-[320px] h-fit bg-stone-900 rounded-3xl overflow-hidden border border-stone-800 shadow-xl group hover:-translate-y-1 transition-all duration-300 snap-start" data-category="chimeneas">
+                <div class="relative overflow-hidden aspect-[3/5]">
+                    <div class="absolute inset-0 bg-stone-950 flex items-center justify-center">
+                        <span class="text-xs text-stone-500">Chimenea de Piedra</span>
+                    </div>
+                    <img src="A13.jpeg" alt="Sendero de Adoquines" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-90">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-90"></div>
+                    <div class="absolute bottom-6 left-6 right-6"></div>
+                </div>
+            </div>
+
+            <div class="project-card flex-none w-[85vw] sm:w-[320px] h-fit bg-stone-900 rounded-3xl overflow-hidden border border-stone-800 shadow-xl group hover:-translate-y-1 transition-all duration-300 snap-start" data-category="chimeneas">
+                <div class="relative overflow-hidden aspect-[3/5]">
+                    <div class="absolute inset-0 bg-stone-950 flex items-center justify-center">
+                        <span class="text-xs text-stone-500">Chimenea de Piedra</span>
+                    </div>
+                    <img src="A17.jpeg" alt="Sendero de Adoquines" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-90">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-90"></div>
+                    <div class="absolute bottom-6 left-6 right-6"></div>
+                </div>
+            </div>
+
+            <div class="project-card flex-none w-[85vw] sm:w-[320px] h-fit bg-stone-900 rounded-3xl overflow-hidden border border-stone-800 shadow-xl group hover:-translate-y-1 transition-all duration-300 snap-start" data-category="chimeneas">
+                <div class="relative overflow-hidden aspect-[3/5]">
+                    <div class="absolute inset-0 bg-stone-950 flex items-center justify-center">
+                        <span class="text-xs text-stone-500">Chimenea de Piedra</span>
+                    </div>
+                    <img src="A36.jpeg" alt="Sendero de Adoquines" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-90">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-90"></div>
+                    <div class="absolute bottom-6 left-6 right-6"></div>
+                </div>
+            </div>
+
+            <div class="project-card flex-none w-[85vw] sm:w-[320px] h-fit bg-stone-900 rounded-3xl overflow-hidden border border-stone-800 shadow-xl group hover:-translate-y-1 transition-all duration-300 snap-start" data-category="chimeneas">
+                <div class="relative overflow-hidden aspect-[3/5]">
+                    <div class="absolute inset-0 bg-stone-950 flex items-center justify-center">
+                        <span class="text-xs text-stone-500">Chimenea de Piedra</span>
+                    </div>
+                    <img src="A37.jpeg" alt="Sendero de Adoquines" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-90">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-90"></div>
+                    <div class="absolute bottom-6 left-6 right-6"></div>
+                </div>
+            </div>
+            
+            <div class="project-card flex-none w-[85vw] sm:w-[320px] h-fit bg-stone-900 rounded-3xl overflow-hidden border border-stone-800 shadow-xl group hover:-translate-y-1 transition-all duration-300 snap-start" data-category="chimeneas">
+                <div class="relative overflow-hidden aspect-[3/5]">
+                    <div class="absolute inset-0 bg-stone-950 flex items-center justify-center">
+                        <span class="text-xs text-stone-500">Chimenea de Piedra</span>
+                    </div>
+                    <img src="A38.jpeg" alt="Sendero de Adoquines" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-90">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-90"></div>
+                    <div class="absolute bottom-6 left-6 right-6"></div>
+                </div>
+            </div>
+
+            <div class="project-card flex-none w-[85vw] sm:w-[320px] h-fit bg-stone-900 rounded-3xl overflow-hidden border border-stone-800 shadow-xl group hover:-translate-y-1 transition-all duration-300 snap-start" data-category="chimeneas">
+                <div class="relative overflow-hidden aspect-[3/5]">
+                    <div class="absolute inset-0 bg-stone-950 flex items-center justify-center">
+                        <span class="text-xs text-stone-500">Chimenea de Piedra</span>
+                    </div>
+                    <img src="A31.jpeg" alt="Sendero de Adoquines" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-90">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-90"></div>
+                    <div class="absolute bottom-6 left-6 right-6"></div>
+                </div>
+            </div>
+
+            <div class="project-card flex-none w-[85vw] sm:w-[320px] h-fit bg-stone-900 rounded-3xl overflow-hidden border border-stone-800 shadow-xl group hover:-translate-y-1 transition-all duration-300 snap-start" data-category="chimeneas">
+                <div class="relative overflow-hidden aspect-[3/5]">
+                    <div class="absolute inset-0 bg-stone-950 flex items-center justify-center">
+                        <span class="text-xs text-stone-500">Chimenea de Piedra</span>
+                    </div>
+                    <img src="A32.jpeg" alt="Sendero de Adoquines" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-90">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-90"></div>
+                    <div class="absolute bottom-6 left-6 right-6"></div>
+                </div>
+            </div>
+
+            <div class="project-card flex-none w-[85vw] sm:w-[320px] h-fit bg-stone-900 rounded-3xl overflow-hidden border border-stone-800 shadow-xl group hover:-translate-y-1 transition-all duration-300 snap-start" data-category="chimeneas">
+                <div class="relative overflow-hidden aspect-[3/5]">
+                    <div class="absolute inset-0 bg-stone-950 flex items-center justify-center">
+                        <span class="text-xs text-stone-500">Chimenea de Piedra</span>
+                    </div>
+                    <img src="A33.jpeg" alt="Sendero de Adoquines" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-90">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-90"></div>
+                    <div class="absolute bottom-6 left-6 right-6"></div>
+                </div>
+            </div>
+
+            <div class="project-card flex-none w-[85vw] sm:w-[320px] h-fit bg-stone-900 rounded-3xl overflow-hidden border border-stone-800 shadow-xl group hover:-translate-y-1 transition-all duration-300 snap-start" data-category="chimeneas">
+                <div class="relative overflow-hidden aspect-[3/5]">
+                    <div class="absolute inset-0 bg-stone-950 flex items-center justify-center">
+                        <span class="text-xs text-stone-500">Chimenea de Piedra</span>
+                    </div>
+                    <img src="A34.jpeg" alt="Sendero de Adoquines" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-90">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-90"></div>
+                    <div class="absolute bottom-6 left-6 right-6"></div>
+                </div>
+            </div>
+
+            <div class="project-card flex-none w-[85vw] sm:w-[320px] h-fit bg-stone-900 rounded-3xl overflow-hidden border border-stone-800 shadow-xl group hover:-translate-y-1 transition-all duration-300 snap-start" data-category="chimeneas">
+                <div class="relative overflow-hidden aspect-[3/5]">
+                    <div class="absolute inset-0 bg-stone-950 flex items-center justify-center">
+                        <span class="text-xs text-stone-500">Chimenea de Piedra</span>
+                    </div>
+                    <img src="A35.jpeg" alt="Sendero de Adoquines" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-90">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-90"></div>
+                    <div class="absolute bottom-6 left-6 right-6"></div>
+                </div>
+            </div>
+
+        </div> <div class="max-w-7xl mx-auto mt-2 flex items-center justify-between">
+            <div>
+                <p class="text-stone-500 text-sm uppercase tracking-widest flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
+                    Swipe to see more
+                </p>
+            </div>
+            <div class="text-amber-500 font-mono text-lg font-bold">
+                <span id="current-slide">01</span>
+                <span class="text-stone-700"> / </span>
+                <span id="total-slides" class="text-stone-400">00</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const sliderContainer = document.getElementById('slider-container');
+        const slides = document.querySelectorAll('.project-card');
+        const currentSlideEl = document.getElementById('current-slide');
+        const totalSlidesEl = document.getElementById('total-slides');
+
+        if (!sliderContainer || slides.length === 0 || !currentSlideEl || !totalSlidesEl) {
+            return;
+        }
+
+        totalSlidesEl.textContent = String(slides.length).padStart(2, '0');
+
+        const updateCounter = () => {
+            let minDistance = Infinity;
+            let activeIndex = 0;
+            const containerRect = sliderContainer.getBoundingClientRect();
+
+            slides.forEach((slide, index) => {
+                const slideRect = slide.getBoundingClientRect();
+                const distance = Math.abs(slideRect.left - containerRect.left);
+                if (distance < minDistance) {
+                    minDistance = distance;
+                    activeIndex = index;
+                }
+            });
+
+            currentSlideEl.textContent = String(activeIndex + 1).padStart(2, '0');
+        };
+
+        sliderContainer.addEventListener('scroll', updateCounter);
+        updateCounter(); // Inicializa el contador
+    });
+</script>
+<!-- Tu sección de video debajo continuaría igual... -->
+
+
+    <!-- DYNAMIC VIDEO SHOWCASE -->
+    <section class="py-24 bg-[#181818] border-y border-stone-800 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-amber-500 text-xs font-bold uppercase tracking-widest">On the Move</span>
+                    <h2 class="text-3xl sm:text-4xl font-serif font-semibold text-white">Cinematic Tours of Our Works</h2>
+                    <p class="text-stone-300 text-sm leading-relaxed font-light">
+                        Melvin Josue Ratliff remains committed to excellence in garden design, always seeking to inspire and educate his clients about the importance of green spaces. His passion and dedication make him a benchmark in the landscaping sector in the United States.
+                    </p>
+                    <div class="flex items-center space-x-4 pt-2">
+                        
+                        
+                    </div>
+                </div>
+
+                <!-- Simulated Premium Interactive Video Player -->
+                <div class="lg:col-span-7">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-stone-800 aspect-video group">
+                        <!-- Simulated video cover thumbnail -->
+                         <video
+            id="video-player"
+            class="w-full h-full object-cover"
+            controls
+            autoplay
+            muted
+            loop
+            playsinline
+        >
+                        
+                        
+                        <!-- Video Play overlay overlay -->
+                         
+            <source src="B1.mp4" type="video/mp4">
+            Tu navegador no soporta videos HTML5.
+        </video>
+                            <button id="play-video-btn" class="w-20 h-20 rounded-full bg-amber-500 hover:bg-amber-600 text-stone-950 flex items-center justify-center text-2xl shadow-lg transition-transform duration-300 group-hover:scale-110">
+                                <i class="fa-solid fa-play ml-1"></i>
+                            </button>
+                        </div>
+
+                        
+                            <!-- Sound wave simulator represent video audio/visual loop -->
+                            <div class="w-full z-10 flex items-end justify-between h-20 space-x-1.5 px-6">
+                                <div class="w-full h-12 bg-amber-500 rounded-t animate-[bounce_1.2s_infinite_100ms]"></div>
+                                <div class="w-full h-24 bg-amber-500 rounded-t animate-[bounce_1s_infinite_200ms]"></div>
+                                <div class="w-full h-16 bg-amber-500 rounded-t animate-[bounce_1.4s_infinite_300ms]"></div>
+                                <div class="w-full h-8 bg-amber-500 rounded-t animate-[bounce_1.1s_infinite_400ms]"></div>
+                                <div class="w-full h-20 bg-amber-500 rounded-t animate-[bounce_1.3s_infinite_500ms]"></div>
+                                <div class="w-full h-28 bg-amber-500 rounded-t animate-[bounce_0.9s_infinite_150ms]"></div>
+                                <div class="w-full h-14 bg-amber-500 rounded-t animate-[bounce_1.5s_infinite_250ms]"></div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- CONTACT SECTION -->
+    <section id="contacto" class="py-24 bg-[#181818] border-t border-stone-800 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+                
+                <!-- Contact Direct Info -->
+                <div class="lg:col-span-5 space-y-8">
+                    <div class="space-y-4">
+                        <span class="text-amber-500 text-xs font-bold uppercase tracking-widest">Get Started Today</span>
+                        <h2 class="text-3xl sm:text-4xl font-serif font-semibold text-white">Ready to Elevate Your Property?</h2>
+                        <p class="text-stone-300 text-sm leading-relaxed font-light">
+                           We can't wait to hear your ideas and help you plan and realize your dream backyard. Contact us today by phone, social media, or through our premium quick contact form.
+                        </p>
+                    </div>
+
+                    <!-- Quick Direct Links Card -->
+                    <div class="bg-stone-900 rounded-3xl p-6 border border-stone-800 space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-10 h-10 bg-amber-500/10 border border-amber-500/30 rounded-xl flex items-center justify-center text-amber-500 text-base shrink-0">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <span class="block text-xs uppercase tracking-wider text-stone-400">Professional Hotline</span>
+                                <a href="tel:248-662-6108" class="text-lg font-bold text-white hover:text-amber-500 transition-all">248-662-6108</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="w-10 h-10 bg-amber-500/10 border border-amber-500/30 rounded-xl flex items-center justify-center text-amber-500 text-base shrink-0">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <span class="block text-xs uppercase tracking-wider text-stone-400">Official Email</span>
+                                <a href="mailto:info@mjrbrickpavers.com" class="text-sm font-semibold text-white hover:text-amber-500 transition-all">Mjrbrick@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <!-- Direct Premium Social Networks links requested by user -->
+                        <div class="pt-4 border-t border-stone-800">
+                            <span class="block text-xs uppercase tracking-wider text-stone-400 mb-3">Find us on Social Media</span>
+                            <div class="flex space-x-4">
+                                <a href="https://facebook.com" target="_blank" class="w-12 h-12 bg-stone-950 hover:bg-[#1877F2] text-stone-400 hover:text-white rounded-xl flex items-center justify-center text-xl transition-all border border-stone-800 hover:border-transparent">
+                                    <i class="fa-brands fa-facebook"></i>
+                                </a>
+                                <a href="https://instagram.com" target="_blank" class="w-12 h-12 bg-stone-950 hover:bg-[#E1306C] text-stone-400 hover:text-white rounded-xl flex items-center justify-center text-xl transition-all border border-stone-800 hover:border-transparent">
+                                    <i class="fa-brands fa-instagram"></i>
+                        </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 bg-stone-900 p-8 sm:p-12 rounded-3xl border border-stone-800 shadow-2xl relative">
+    <h3 class="font-serif text-2xl font-semibold text-white mb-6">Free Consultation Schedule</h3>
+    <form id="premium-contact-form" class="space-y-6">
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div class="space-y-2">
+                <label class="block text-xs uppercase tracking-wider text-stone-400 font-bold">Full Name</label>
+                <input type="text" id="form-name" required class="w-full bg-stone-950 border border-stone-800 focus:border-amber-500 rounded-xl px-4 py-3.5 text-white text-sm focus:outline-none transition-all placeholder-stone-600" placeholder="Ej: Melvin Ratliff">
+            </div>
+            
+            <div class="space-y-2">
+    <label class="block text-xs uppercase tracking-wider text-stone-400 font-bold">City / Location</label>
+    <input type="text" id="form-city" required class="w-full bg-stone-950 border border-stone-800 focus:border-amber-500 rounded-xl px-4 py-3.5 text-white text-sm focus:outline-none transition-all placeholder-stone-600" placeholder="Ej: Detroit, MI">
+</div>
+        </div>
+
+        <div class="space-y-2">
+            <label class="block text-xs uppercase tracking-wider text-stone-400 font-bold">Type of Project Desired</label>
+            <select id="form-project-type" class="w-full bg-stone-950 border border-stone-800 focus:border-amber-500 rounded-xl px-4 py-3.5 text-white text-sm focus:outline-none transition-all">
+                <option value="Patio de Adoquines de Ladrillo">Brick Paver Patio</option>
+                <option value="Chimenea de Piedra / Fogata">Stone Chimney / Bonfire</option>
+                <option value="Paisajismo Completo & Jardín">Complete Landscaping & Garden</option>
+                <option value="Paredes de Ladrillo Estructurales">Structural Brick Walls</option>
+                <option value="Otros">OTHERS</option>
+            </select>
+        </div>
+
+        <div class="space-y-2">
+            <label class="block text-xs uppercase tracking-wider text-stone-400 font-bold">Message / Additional Details</label>
+            <textarea id="form-message" rows="4" class="w-full bg-stone-950 border border-stone-800 focus:border-amber-500 rounded-xl px-4 py-3.5 text-white text-sm focus:outline-none transition-all placeholder-stone-600" placeholder="Tell us about the space, the dimensions, or your aesthetic vision..."></textarea>
+        </div>
+
+        <button type="submit" id="submit-form-btn" class="w-full bg-amber-500 hover:bg-amber-600 text-stone-950 font-bold py-4 rounded-xl transition-all duration-300 flex items-center justify-center space-x-2 shadow-lg cursor-pointer">
+            <i class="fa-solid fa-paper-plane"></i>
+            <span>SEND REQUEST</span>
+        </button>
+    </form>
+
+    <div id="form-success-box" class="hidden absolute inset-0 bg-stone-900 rounded-3xl p-8 flex flex-col items-center justify-center text-center z-10">
+        <div class="w-16 h-16 bg-green-500/10 border border-green-500/30 rounded-full flex items-center justify-center text-green-500 text-2xl mb-4">
+            <i class="fa-solid fa-check"></i>
+        </div>
+        <h4 class="font-serif text-2xl font-bold text-white">¡Request Sent Successfully!</h4>
+        <p class="text-stone-400 text-sm mt-2 max-w-sm">Melvin Ratliff or one of our masonry advisors will contact you within less than 24 business hours.</p>
+        <button id="reset-form-btn" class="mt-6 bg-stone-800 hover:bg-stone-700 text-stone-200 text-xs uppercase tracking-widest font-bold px-6 py-3 rounded-xl transition-all cursor-pointer">Send another message</button>
+    </div>
+</div>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const contactForm = document.getElementById('premium-contact-form');
+        const formSuccessBox = document.getElementById('form-success-box');
+        const resetFormBtn = document.getElementById('reset-form-btn');
+
+        if (contactForm) {
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault(); // Detiene la recarga de la página
+
+               // Capturamos los campos exactos del HTML (Ahora con la ciudad)
+const name = document.getElementById('form-name').value;
+const city = document.getElementById('form-city').value;
+const projectType = document.getElementById('form-project-type').value;
+const details = document.getElementById('form-message').value || 'Sin detalles adicionales';
+
+// Estructuramos el mensaje premium para WhatsApp
+const message = `*NUEVA SOLICITUD DE CONSULTA GRATUITA* 📋✨\n\n` +
+                `👤 *Cliente:* ${name}\n` +
+                `📍 *Ubicación:* ${city}\n` +
+                `📁 *Tipo de Proyecto:* ${projectType.toUpperCase()}\n` +
+                `📝 *Detalles:* ${details}`;
+                
+                const encodedMessage = encodeURIComponent(message);
+                
+                // Abre el chat de WhatsApp
+                window.open(`https://wa.me/12486626108?text=${encodedMessage}`, '_blank');
+
+                // Muestra la tarjeta verde de éxito
+                if (formSuccessBox) {
+                    formSuccessBox.classList.remove('hidden');
+                }
+            });
+        }
+
+        if (resetFormBtn) {
+            resetFormBtn.addEventListener('click', () => {
+                if (contactForm) {
+                    contactForm.reset(); 
+                }
+                if (formSuccessBox) {
+                    formSuccessBox.classList.add('hidden'); 
+                }
+            });
+        }
+    });
+</script>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-stone-950 text-stone-400 py-16 border-t border-stone-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-12">
+            
+            <!-- Company Intro footer -->
+            <div class="space-y-4 md:col-span-2">
+                <div class="flex items-center space-x-3">
+                    <div class="bg-amber p-1.5 rounded flex flex-col items-center justify-center border border-stone-200">
+                        <span class="text-white font-extrabold text-lg tracking-tighter leading-none font-serif">MJR</span>
+                    </div>
+                    <span class="font-white text-lg text-white font-bold tracking-wider">MJR BRICK PAVERS</span>
+                </div>
+                <p class="text-xs text-stone-400 max-w-md leading-relaxed">
+                    22 years sculpting stone and designing premium pavers with an unwavering commitment to efficient delivery, outstanding aesthetic detail and maximum customer satisfaction.
+                <p class="text-xs text-stone-500">
+                    Melvin J. Ratliff Quality Seal. All rights reserved&copy; 2026.
+                </p>
+            </div>
+
+            <!-- Contact info quick glance -->
+            <div class="space-y-4">
+                <h4 class="text-white text-xs uppercase tracking-widest font-bold">Direct Contact</h4>
+                <p class="text-xs text-stone-400">Professional attention 24 hours a day through our channels:</p>
+                <div class="space-y-1.5 text-xs">
+                    <p class="text-white font-bold"><i class="fa-solid fa-phone text-amber-500 mr-2"></i> 248-662-6108</p>
+                    <p><i class="fa-solid fa-envelope text-amber-500 mr-2"></i> Mjrbrick@gmail.com</p>
+                </div>
+                
+            </div>
+    </footer>
+
+    <!-- INTERACTIVE SCRIPTS -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+  const btnAntes = document.getElementById('btn-antes');
+  const btnDespues = document.getElementById('btn-despues');
+  const glider = document.getElementById('glider');
+  const track = document.getElementById('track');
+
+  if (!btnAntes || !btnDespues || !glider || !track) return;
+
+  btnAntes.addEventListener('click', () => {
+    btnAntes.classList.add('active');
+    btnDespues.classList.remove('active');
+    
+    // Regresa el interruptor a la izquierda
+    glider.style.transform = 'translateX(0)';
+    // Muestra el grupo 1 (Antes)
+    track.style.transform = 'translateX(0)';
+  });
+
+  btnDespues.addEventListener('click', () => {
+    btnDespues.classList.add('active');
+    btnAntes.classList.remove('active');
+    
+    // Mueve el interruptor a la derecha
+    glider.style.transform = 'translateX(100%)';
+    // SOLUCIÓN: Mueve el carrusel exactamente el 50% de su ancho total
+    track.style.transform = 'translateX(-50%)'; 
+  });
+});
+        
+        // 1. Mobile Menu Open/Close Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // 2. Interactive Before/After Slide Logic
+        const sliderContainer = document.getElementById('before-after-slider');
+        const afterOverlay = document.getElementById('after-image-overlay');
+        const afterFullImage = document.getElementById('after-full-image');
+        const sliderHandle = document.getElementById('slider-handle');
+
+        function setSliderWidth(xPos) {
+            const rect = sliderContainer.getBoundingClientRect();
+            let relativeX = xPos - rect.left;
+            
+            // Limit values within boundary
+            if (relativeX < 0) relativeX = 0;
+            if (relativeX > rect.width) relativeX = rect.width;
+
+            const percentage = (relativeX / rect.width) * 100;
+            afterOverlay.style.width = `${percentage}%`;
+            sliderHandle.style.left = `${percentage}%`;
+        }
+
+        // Handle resizing of after photo inside the responsive div
+        function updateAfterImageSize() {
+            const rect = sliderContainer.getBoundingClientRect();
+            afterFullImage.style.width = `${rect.width}px`;
+        }
+        window.addEventListener('resize', updateAfterImageSize);
+        updateAfterImageSize();
+
+        // Mouse & Touch events for Slider
+        let isDragging = false;
+        
+        const startDragging = () => { isDragging = true; };
+        const stopDragging = () => { isDragging = false; };
+        
+        sliderHandle.addEventListener('mousedown', startDragging);
+        window.addEventListener('mouseup', stopDragging);
+        
+        window.addEventListener('mousemove', (e) => {
+            if (!isDragging) return;
+            setSliderWidth(e.clientX);
+        });
+
+        // Touch Support for Mobile Viewers
+        sliderHandle.addEventListener('touchstart', startDragging);
+        window.addEventListener('touchend', stopDragging);
+        window.addEventListener('touchmove', (e) => {
+            if (!isDragging) return;
+            setSliderWidth(e.touches[0].clientX);
+        });
+
+
+        // 3. Filterable Gallery Tab Logic
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const projectCards = document.querySelectorAll('.project-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active styling from other buttons
+                filterBtns.forEach(b => {
+                    b.classList.remove('active', 'bg-amber-500', 'text-stone-950');
+                    b.classList.add('bg-stone-900', 'text-stone-300');
+                });
+                
+                // Add active styling to clicked button
+                btn.classList.add('active', 'bg-amber-500', 'text-stone-950');
+                btn.classList.remove('bg-stone-900', 'text-stone-300');
+
+                const filterVal = btn.getAttribute('data-filter');
+
+                projectCards.forEach(card => {
+                    if (filterVal === 'todos' || card.getAttribute('data-category') === filterVal) {
+                        card.classList.remove('hidden');
+                    } else {
+                        card.classList.add('hidden');
+                    }
+                });
+            });
+        });
+
+
+
+   
+</script>
+<script>
+  // Capturamos el contenedor del menú móvil y todos los enlaces con la clase 'mobile-link'
+  const menuMovil = document.getElementById('mobile-menu');
+  const enlacesMoviles = document.querySelectorAll('.mobile-link');
+
+  // Recorremos cada enlace y le programamos la acción de cierre
+  enlacesMoviles.forEach(enlace => {
+    enlace.addEventListener('click', () => {
+      // Agrega la clase hidden para que el menú se repliegue al instante hacia arriba
+      menuMovil.classList.add('hidden');
+    });
+  });
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const slider = document.getElementById('before-after-slider');
+    const handle = document.getElementById('slider-handle');
+    const overlay = document.getElementById('after-image-overlay');
+    const labelBefore = document.getElementById('label-before');
+    const labelAfter = document.getElementById('label-after');
+    
+    // Nuevos elementos para cambiar imágenes
+    const imgBefore = document.getElementById('img-before');
+    const imgAfter = document.getElementById('img-after');
+    const tabs = document.querySelectorAll('.project-tab');
+
+    if (!slider || !handle || !overlay) return;
+
+    let isDragging = false;
+
+    // --- FUNCIÓN DE MOVIMIENTO ---
+    const moveSlider = (clientX, smooth = false) => {
+        const rect = slider.getBoundingClientRect();
+        let x = clientX - rect.left;
+        let percentage = (x / rect.width) * 100;
+
+        if (percentage < 0) percentage = 0;
+        if (percentage > 100) percentage = 100;
+
+        if (smooth) {
+            handle.classList.add('duration-300');
+            overlay.classList.add('duration-300');
+            setTimeout(() => {
+                handle.classList.remove('duration-300');
+                overlay.classList.remove('duration-300');
+            }, 300);
+        }
+
+        handle.style.left = `${percentage}%`;
+        overlay.style.clipPath = `inset(0 0 0 ${percentage}%)`;
+
+        // Ocultar etiquetas por proximidad
+        if (percentage < 18) labelBefore.classList.add('opacity-0');
+        else labelBefore.classList.remove('opacity-0');
+
+        if (percentage > 82) labelAfter.classList.add('opacity-0');
+        else labelAfter.classList.remove('opacity-0');
+    };
+
+    // --- ANIMACIÓN DE VISTAZO (PEEK) ---
+    const triggerPeekAnimation = () => {
+        setTimeout(() => {
+            moveSlider(slider.getBoundingClientRect().left + (slider.offsetWidth * 0.6), true);
+            setTimeout(() => {
+                moveSlider(slider.getBoundingClientRect().left + (slider.offsetWidth * 0.5), true);
+            }, 400);
+        }, 300);
+    };
+
+    // --- MAGIA: CAMBIO DE PROYECTO ---
+    tabs.forEach(tab => {
+        tab.addEventListener('click', (e) => {
+            if (tab.classList.contains('active')) return;
+
+            // 1. Intercambiar estilos visuales de los botones
+            tabs.forEach(t => {
+                t.classList.remove('active', 'bg-white', 'text-stone-950', 'border-white');
+                t.classList.add('bg-stone-950', 'text-stone-400', 'border-stone-800');
+            });
+            tab.classList.remove('bg-stone-950', 'text-stone-400', 'border-stone-800');
+            tab.classList.add('active', 'bg-white', 'text-stone-950', 'border-white');
+
+            // 2. Efecto Fade-out (Desvanecer imágenes viejas)
+            imgBefore.classList.add('opacity-0');
+            imgAfter.classList.add('opacity-0');
+
+            setTimeout(() => {
+                // 3. Cambiar las rutas de las imágenes por las del botón seleccionado
+                imgBefore.src = tab.getAttribute('data-before');
+                imgAfter.src = tab.getAttribute('data-after');
+
+                // 4. Regresar el slider exactamente al centro (50%) en silencio
+                handle.style.left = '50%';
+                overlay.style.clipPath = 'inset(0 0 0 50%)';
+
+                // 5. Efecto Fade-in (Mostrar nuevas imágenes ya cambiadas)
+                imgBefore.classList.remove('opacity-0');
+                imgAfter.classList.remove('opacity-0');
+
+                // 6. Hacer el amago de movimiento de bienvenida para el nuevo proyecto
+                triggerPeekAnimation();
+            }, 300); // Espera que termine el desvanecimiento de 300ms
+        });
+    });
+
+    // --- EVENTOS DE ARRASTRE ---
+    const startDragging = () => isDragging = true;
+    const stopDragging = () => isDragging = false;
+
+    handle.addEventListener('mousedown', startDragging);
+    window.addEventListener('mouseup', stopDragging);
+    window.addEventListener('mousemove', (e) => { if (isDragging) moveSlider(e.clientX); });
+
+    handle.addEventListener('touchstart', startDragging);
+    window.addEventListener('touchend', stopDragging);
+    window.addEventListener('touchmove', (e) => { if (isDragging) moveSlider(e.touches[0].clientX); });
+
+    slider.addEventListener('click', (e) => {
+        if (e.target.closest('#slider-handle')) return;
+        moveSlider(e.clientX, true);
+    });
+
+    // Arrancar el vistazo inicial la primera vez que carga la página
+    triggerPeekAnimation();
+});
+</script>
+<script>
+    const carousel = document.getElementById('gallery-carousel');
+    const totalSlides = document.querySelectorAll('.project-card').length;
+    const currentSlideDisplay = document.getElementById('current-slide');
+    const totalSlidesDisplay = document.getElementById('total-slides');
+
+    // Inicializar total
+    totalSlidesDisplay.innerText = totalSlides.toString().padStart(2, '0');
+
+    // Escuchar el scroll del carrusel
+    carousel.addEventListener('scroll', () => {
+        const slideWidth = carousel.querySelector('.project-card').offsetWidth + 24; // 24 es el gap
+        const activeSlide = Math.round(carousel.scrollLeft / slideWidth) + 1;
+        currentSlideDisplay.innerText = activeSlide.toString().padStart(2, '0');
+    });
+    
+</script>
+
+</body>
+</html>
